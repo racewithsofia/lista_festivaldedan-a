@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #ffb834;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-block: 20px;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    margin-block: 15px;
+}
+
+img {
+    border-radius: 30px;
+    width: 260px;
+}
+
+#competitivas {
+    background: #148f70;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    font-style: italic;
+}
+
+#compras {
+    background: #148f70;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    border-radius: 15px;    
+    color: rgb(255, 255, 255);
+    font-style: italic;
+}
+
+#compras li {
+    list-style-type: square;
+}
+
+#compras li::marker {
+    font-size: 20px;
+    color: rgb(255, 200, 48);
+}
